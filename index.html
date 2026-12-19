@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Hritik Collectives — live music, singers and instrumental artists.">
+<title>Hritik Collectives | Live Music & Artist Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080808;--panel:#12110f;--gold:#d6b16d;--gold2:#f3dfb2;--muted:#aaa49a;--line:rgba(214,177,109,.23)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f6f2e9;font-family:'DM Sans',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,90%);margin:auto}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #292319}
+.brand{font-size:14px;letter-spacing:3px;font-weight:700;color:var(--gold2)}.brand small{display:block;font-size:8px;letter-spacing:4px;color:#a9a297;margin-top:-3px}
+.links{display:flex;gap:25px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#d4cec2}.links a:hover{color:var(--gold)}
+.hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(5,5,5,.97) 0%,rgba(5,5,5,.82) 46%,rgba(5,5,5,.12) 100%),url('images/8906.webp') center 40%/cover no-repeat}
+.hero:after{content:'HC';position:absolute;right:4%;top:50%;transform:translateY(-50%);font:600 clamp(220px,34vw,460px)/1 'Playfair Display',serif;color:rgba(243,223,178,.08);pointer-events:none}
+.hero-inner{position:relative;z-index:1;padding:90px 0;max-width:720px}.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font:600 clamp(48px,7vw,86px)/1.06 'Playfair Display',serif;margin:24px 0 18px;letter-spacing:-2px}h1 em{font-style:normal;color:var(--gold2)}
+.hero p{max-width:520px;color:#d0c9bc;font-size:15px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;padding:13px 22px;background:var(--gold);color:#100e09;font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;border:1px solid var(--gold)}.btn.outline{background:transparent;color:var(--gold2)}
+.section{padding:88px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:35px}
+h2{font:600 clamp(34px,4.5vw,51px)/1.15 'Playfair Display',serif;margin:10px 0}.lead{max-width:560px;color:var(--muted);font-size:14px}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:75px;align-items:center}.portrait{height:430px;overflow:hidden;border:1px solid var(--line);background:#151515}.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:grayscale(1)}
+.about-copy p{color:#bcb5aa;font-size:14px}.rule{width:48px;height:2px;background:var(--gold);margin:20px 0}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.category{padding:24px;min-height:175px;border:1px solid #302719;background:linear-gradient(145deg,#19160f,#0d0d0d);transition:.2s}.category:hover{transform:translateY(-3px);border-color:var(--gold)}.category small{color:var(--gold);letter-spacing:2px;font-size:9px}.category h3{font:600 25px 'Playfair Display',serif;margin:24px 0 5px}.category p{font-size:12px;color:#aaa;margin:0}
+.video-section{background:#0d0d0d;border-block:1px solid #241e14}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 25px}.filter{border:1px solid #4a3a21;background:transparent;color:#c9c0b1;padding:8px 13px;font:600 9px 'DM Sans';letter-spacing:1px;text-transform:uppercase;cursor:pointer}.filter.active,.filter:hover{background:var(--gold);border-color:var(--gold);color:#100e09}
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.video-card{background:#151515;border:1px solid #302719;overflow:hidden}.video-card video{width:100%;aspect-ratio:16/9;display:block;object-fit:cover;background:#030303}.video-meta{padding:14px 16px}.video-meta span{font-size:9px;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold)}.video-meta h3{font-size:14px;margin:4px 0 0}.empty{padding:30px;border:1px dashed #65502c;color:#aaa;grid-column:1/-1;text-align:center}
+.contact{padding:72px 0;background:linear-gradient(110deg,#1d170d,#0b0b0b 75%);border-bottom:1px solid var(--line)}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{max-width:650px}.contact p{color:#aaa;margin:0}.footer{padding:24px 0;display:flex;justify-content:space-between;color:#777;font-size:9px;letter-spacing:1px;text-transform:uppercase}.footer b{color:var(--gold)}
+@media(max-width:760px){.nav{height:68px}.links{gap:12px;font-size:8px}.links a:first-child{display:none}.hero{min-height:560px;background-position:58% center}.about{grid-template-columns:1fr;gap:30px}.portrait{height:350px}.categories,.video-grid{grid-template-columns:repeat(2,1fr)}.section{padding:68px 0}.contact-inner{display:block}.contact .btn{margin-top:22px}}
+@media(max-width:480px){.wrap{width:90%}.brand{font-size:11px;letter-spacing:2px}.links{gap:9px}.hero h1{font-size:48px}.categories,.video-grid{grid-template-columns:1fr}.section-top{display:block}.lead{margin-top:12px}.footer{display:block;line-height:2.2}}
+</style></head>
+<body>
+<header class="wrap nav"><a class="brand" href="#home">HRITIK COLLECTIVES<small>LIVE MUSIC · ARTIST MANAGEMENT</small></a><nav class="links"><a href="#about">About</a><a href="#performances">Performances</a><a href="#videos">Videos</a><a href="#contact">Contact</a></nav></header>
+<main id="home">
+<section class="hero"><div class="wrap"><div class="hero-inner"><div class="eyebrow">Live music · Curated artists</div><h1>Where music<br>creates <em>memories.</em></h1><p>Distinctive voices, expressive instrumental artists and energetic live performances — thoughtfully brought together by Hritik Collectives.</p><div class="actions"><a class="btn" href="#videos">Explore videos ↗</a><a class="btn outline" href="#contact">Bookings & enquiries</a></div></div></div></section>
+<section class="section wrap about" id="about"><div class="portrait"><img src="images/1000126380.png" alt="Hritik Collectives profile"></div><div class="about-copy"><div class="eyebrow">The collective</div><h2>About Hritik<br>Collectives</h2><div class="rule"></div><p>Hritik Collectives is built around a love for live music and the artists who bring it to life. We connect event experiences with talented performers through thoughtful artist management and curated musical line-ups.</p><p>From soulful vocals and instrumental showcases to energetic band performances, every artist and every set adds its own character to the occasion.</p></div></section>
+<section class="section wrap" id="performances"><div class="section-top"><div><div class="eyebrow">Explore the sound</div><h2>Our performances</h2></div><p class="lead">Explore our artists and live performance styles.</p></div><div class="categories">
+<a class="category" href="#videos" data-filter-link="Choir"><small>01 — VOCALS</small><h3>Choir</h3><p>Harmony-led group vocal performances.</p></a>
+<a class="category" href="#videos" data-filter-link="Singing"><small>02 — VOCALS</small><h3>Female Singer</h3><p>Expressive lead vocals and live singing.</p></a>
+<a class="category" href="#videos" data-filter-link="Sitar"><small>03 — STRINGS</small><h3>Sitar</h3><p>Rich, melodic instrumental performances.</p></a>
+<a class="category" href="#videos" data-filter-link="Saxophone"><small>04 — WINDS</small><h3>Saxophone</h3><p>Soulful saxophone melodies on stage.</p></a>
+<a class="category" href="#videos" data-filter-link="Singing"><small>05 — LIVE BAND</small><h3>Rock Band · Singing</h3><p>Energetic band-led vocal performances.</p></a>
+<a class="category" href="#videos" data-filter-link="Mixed"><small>06 — COLLABORATIONS</small><h3>Mixed Performances</h3><p>Artists and musical styles coming together.</p></a>
+</div></section>
+<section class="section video-section" id="videos"><div class="wrap"><div class="section-top"><div><div class="eyebrow">On stage, in the moment</div><h2>Performance gallery</h2></div><p class="lead">Real performances. Real artists. Choose a category to explore.</p></div><div class="filters" id="filters"></div><div class="video-grid" id="videoGrid"></div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="eyebrow">Bookings & enquiries</div><h2>Let's create something memorable.</h2><p>For artist availability, performance details and bookings.</p></div><a class="btn" href="https://wa.me/?text=Hi%20Hritik%20Collectives%2C%20I%27d%20like%20to%20enquire%20about%20a%20performance.">Enquire on WhatsApp ↗</a></div></section>
+</main><footer class="wrap footer"><span>© <span id="year"></span> <b>Hritik Collectives</b></span><span>Live Music · Artist Management</span></footer>
+<script src="videos.js"></script><script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const grid=document.getElementById('videoGrid'), filters=document.getElementById('filters');
+const cats=['All','Choir','Singing','Sitar','Saxophone','Mixed'];
+let current='All';
+function render(){grid.innerHTML='';const list=(window.HC_VIDEOS||[]).filter(v=>current==='All'||v.category===current);
+if(!list.length){grid.innerHTML='<div class="empty">Videos for this category will be added soon.</div>';return;}
+list.forEach((v,i)=>{const card=document.createElement('article');card.className='video-card';const player=document.createElement('video');player.controls=true;player.preload='metadata';player.src=v.file;player.playsInline=true;const meta=document.createElement('div');meta.className='video-meta';const type=document.createElement('span');type.textContent=v.category;const title=document.createElement('h3');title.textContent=v.title;meta.append(type,title);card.append(player,meta);grid.append(card);});}
+cats.forEach(c=>{const b=document.createElement('button');b.className='filter'+(c==='All'?' active':'');b.textContent=c;b.onclick=()=>{current=c;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render();};filters.append(b);});
+document.querySelectorAll('[data-filter-link]').forEach(a=>a.addEventListener('click',()=>{const c=a.dataset.filterLink;current=c;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x.textContent===c));render();}));
+render();
+</script></body></html>
