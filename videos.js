@@ -25,8 +25,8 @@ window.HC_VIDEOS = [
     "file": "videos/VID_20261001_131148_007.mp4"
   },
   {
-    "title": "Mixed Band | Stage Performance 05",
-    "category": "Mixed Band",
+    "title": "Golden Lamps Choir | Live Performance",
+    "category": "Golden Lamps Choir",
     "file": "videos/mixed/lv_0_20261207035858.mp4"
   }
 ];
