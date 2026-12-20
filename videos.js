@@ -28,5 +28,10 @@ window.HC_VIDEOS = [
     "title": "Mixed Band | Stage Performance 04",
     "category": "Mixed Band",
     "file": "videos/VID_20261001_131148_007.mp4"
+  },
+  {
+    "title": "Saxophone Band | Live Performance 01",
+    "category": "Saxophone Band",
+    "file": "videos/saxophone/lv_0_20261207035858.mp4"
   }
 ];
