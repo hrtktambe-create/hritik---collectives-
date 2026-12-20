@@ -10,11 +10,6 @@ window.HC_VIDEOS = [
     "file": "videos/VID_20261001_125930_317.mp4"
   },
   {
-    "title": "Mixed Band | Live Performance 01",
-    "category": "Mixed Band",
-    "file": "videos/lv_0_20261207035858.mp4"
-  },
-  {
     "title": "Mixed Band | Stage Performance 02",
     "category": "Mixed Band",
     "file": "videos/lv_7631162180385115409_20261207035343.mp4"
@@ -32,6 +27,6 @@ window.HC_VIDEOS = [
   {
     "title": "Mixed Band | Stage Performance 05",
     "category": "Mixed Band",
-    "file": "videos/saxophone/lv_0_20261207035858.mp4"
+    "file": "videos/mixed/lv_0_20261207035858.mp4"
   }
 ];
