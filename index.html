@@ -35,9 +35,9 @@ h2{font:600 clamp(34px,4.5vw,51px)/1.15 'Playfair Display',serif;margin:10px 0}.
 <section class="hero"><div class="wrap"><div class="hero-inner"><div class="eyebrow">Live music · Curated artists</div><h1 class="hero-brand">Hritik<br><em>Collectives.</em></h1><p>Live music. Curated artists. Unforgettable performances.</p><div class="actions"><a class="btn" href="#videos">Explore videos ↗</a><a class="btn outline" href="#contact">Bookings & enquiries</a></div></div></div></section>
 <section class="section wrap about" id="about"><div class="portrait"><img src="images/1000126380.png" alt="Hritik Collectives profile"></div><div class="about-copy"><div class="eyebrow">The collective</div><h2>About Hritik<br>Collectives</h2><div class="rule"></div><p>Hritik Collectives is built around a love for live music and the artists who bring it to life. We connect event experiences with talented performers through thoughtful artist management and curated musical line-ups.</p><p>From soulful vocals and instrumental showcases to energetic band performances, every artist and every set adds its own character to the occasion.</p></div></section>
 <section class="section wrap" id="performances"><div class="section-top"><div><div class="eyebrow">Explore the sound</div><h2>Our performances</h2></div><p class="lead">Explore our artists and live performance styles.</p></div><div class="categories">
-<a class="category" href="#videos" data-filter-link="Choir"><small>01 — VOCAL ENSEMBLE</small><h3>Choir</h3><p>Group choir performances.</p></a>
+<a class="category" href="#videos" data-filter-link="Golden Lamps Choir"><small>01 — VOCAL ENSEMBLE</small><h3>Golden Lamps Choir</h3><p>Group choir performances.</p></a>
 <a class="category" href="#videos" data-filter-link="Rock Band"><small>02 — LIVE BAND</small><h3>Rock Band</h3><p>Energetic live rock band performances.</p></a>
-<a class="category" href="#videos" data-filter-link="Sitar Classical Band"><small>03 — CLASSICAL STRINGS</small><h3>Sitar Classical Band</h3><p>Classical sitar-led instrumental performances.</p></a>
+<a class="category" href="#videos" data-filter-link="Sitar Classical"><small>03 — CLASSICAL STRINGS</small><h3>Sitar Classical</h3><p>Classical sitar-led instrumental performances.</p></a>
 <a class="category" href="#videos" data-filter-link="Saxophone Band"><small>04 — WINDS</small><h3>Saxophone Band</h3><p>Live saxophone-led band performances.</p></a>
 <a class="category" href="#videos" data-filter-link="Mixed Band"><small>05 — COLLABORATIONS</small><h3>Mixed Band</h3><p>Artists and instruments together on stage.</p></a>
 </div></section>
@@ -47,7 +47,7 @@ h2{font:600 clamp(34px,4.5vw,51px)/1.15 'Playfair Display',serif;margin:10px 0}.
 <script src="videos.js"></script><script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const grid=document.getElementById('videoGrid'), filters=document.getElementById('filters');
-const cats=['All','Choir','Rock Band','Sitar Classical Band','Saxophone Band','Mixed Band'];
+const cats=['All','Golden Lamps Choir','Rock Band','Sitar Classical','Saxophone Band','Mixed Band'];
 let current='All';
 function render(){grid.innerHTML='';const list=(window.HC_VIDEOS||[]).filter(v=>current==='All'||v.category===current);
 if(!list.length){grid.innerHTML='<div class="empty">Videos for this category will be added soon.</div>';return;}
