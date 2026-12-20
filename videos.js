@@ -1,5 +1,10 @@
 window.HC_VIDEOS = [
   {
+    "title": "Golden Lamps Choir | Live Performance",
+    "category": "Golden Lamps Choir",
+    "file": "videos/Ajib Dashtan Hai Ye_1-1_1.mp4"
+  },
+  {
     "title": "Rock Band | Live Show 01",
     "category": "Rock Band",
     "file": "videos/1000116881.mp4"
@@ -25,8 +30,8 @@ window.HC_VIDEOS = [
     "file": "videos/VID_20261001_131148_007.mp4"
   },
   {
-    "title": "Golden Lamps Choir | Live Performance",
-    "category": "Golden Lamps Choir",
+    "title": "Mixed Band | Stage Performance 05",
+    "category": "Mixed Band",
     "file": "videos/mixed/lv_0_20261207035858.mp4"
   }
 ];
