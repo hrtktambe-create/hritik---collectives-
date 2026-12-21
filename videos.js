@@ -49,5 +49,10 @@ window.HC_VIDEOS = [
     "title": "Sitar Classical | Live Performance",
     "category": "Sitar Classical",
     "file": "20260414_002753.mp4"
+  },
+  {
+    "title": "Sitar Classical | Live Performance 02",
+    "category": "Sitar Classical",
+    "file": "lv_0_20261125031857.mp4"
   }
 ];
