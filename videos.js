@@ -20,13 +20,13 @@ window.HC_VIDEOS = [
     "file": "videos/Ajib Dashtan Hai Ye_1-1_1.mp4"
   },
   {
-    "title": "Mixed Band | Stage Performance 05",
-    "category": "Mixed Band",
+    "title": "Symphony | Stage Performance 05",
+    "category": "Symphony",
     "file": "videos/mixed/lv_0_20261207035858.mp4"
   },
   {
-    "title": "Mixed Band | Live Performance 06",
-    "category": "Mixed Band",
+    "title": "Symphony | Live Performance 06",
+    "category": "Symphony",
     "file": "20261126_223547_1.mp4"
   },
   {
