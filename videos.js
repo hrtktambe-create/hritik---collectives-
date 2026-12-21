@@ -1,5 +1,16 @@
 window.HC_VIDEOS = [
   {
+    "title": "Rock Band | Live Show 03",
+    "category": "Rock Band",
+    "file": "videos/IMG_0023.MOV"
+  },
+  {
+    "title": "Rock Band | Live Show 04",
+    "category": "Rock Band",
+    "file": "videos/IMG_0042_1.MOV"
+  },
+
+  {
     "title": "Golden Lamps Choir | Live Performance",
     "category": "Golden Lamps Choir",
     "file": "videos/Ajib Dashtan Hai Ye_1-1_1.mp4"
