@@ -30,6 +30,11 @@ window.HC_VIDEOS = [
     "file": "lv_0_20261125031857.mp4"
   },
   {
+    "title": "Saxophone Band | Live Performance 02",
+    "category": "Saxophone Band",
+    "file": "lv_0_20261219235657.mp4"
+  },
+  {
     "title": "Saxophone Band | Live Performance",
     "category": "Saxophone Band",
     "file": "VID-20260126-WA0013.mp4"
