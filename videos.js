@@ -44,5 +44,10 @@ window.HC_VIDEOS = [
     "title": "Mixed Band | Stage Performance 05",
     "category": "Mixed Band",
     "file": "videos/mixed/lv_0_20261207035858.mp4"
+  },
+  {
+    "title": "Sitar Classical | Live Performance",
+    "category": "Sitar Classical",
+    "file": "20260414_002753.mp4"
   }
 ];
