@@ -15,6 +15,11 @@ window.HC_VIDEOS = [
     "file": "videos/IMG_0042_1.MOV"
   },
   {
+    "title": "BE THE PERSON WHO NEVER STOPS SHOWING UP!",
+    "category": "Rock Band",
+    "file": "BE THE PERSON WHO NEVER STOPS SHOWING UP!😍 ..VIEDEOGRAPHY CREDITS- @suryanshbairathi 🤩EDIT CREDI.mp4"
+  },
+  {
     "title": "Golden Lamps Choir | Live Performance",
     "category": "Golden Lamps Choir",
     "file": "videos/Ajib Dashtan Hai Ye_1-1_1.mp4"
