@@ -25,6 +25,11 @@ window.HC_VIDEOS = [
     "file": "videos/mixed/lv_0_20261207035858.mp4"
   },
   {
+    "title": "Mixed Band | Live Performance 06",
+    "category": "Mixed Band",
+    "file": "20261126_223547_1.mp4"
+  },
+  {
     "title": "Sitar Classical | Live Performance",
     "category": "Sitar Classical",
     "file": "20260414_002753.mp4"
