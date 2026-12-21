@@ -28,5 +28,10 @@ window.HC_VIDEOS = [
     "title": "Sitar Classical | Live Performance 02",
     "category": "Sitar Classical",
     "file": "lv_0_20261125031857.mp4"
+  },
+  {
+    "title": "Saxophone Band | Live Performance",
+    "category": "Saxophone Band",
+    "file": "VID-20260126-WA0013.mp4"
   }
 ];
