@@ -1,5 +1,10 @@
 window.HC_VIDEOS = [
   {
+    "title": "Golden Lamps Choir | YouTube Short",
+    "category": "Golden Lamps Choir",
+    "youtube": "https://www.youtube-nocookie.com/embed/0DWtrZ0XxRg"
+  },
+  {
     "title": "Rock Band | Live Show 03",
     "category": "Rock Band",
     "file": "videos/IMG_0023.MOV"
