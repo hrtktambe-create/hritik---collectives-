@@ -50,7 +50,7 @@ h2{font:600 clamp(34px,4.5vw,51px)/1.15 'Playfair Display',serif;margin:10px 0}.
 <script src="videos.js?v=acea5a7"></script><script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const grid=document.getElementById('videoGrid'), filters=document.getElementById('filters');
-const cats=['All',...new Set((window.HC_VIDEOS||[]).map(v=>v.category))];
+const cats=['All','Golden Lamps Choir','Rock Band','Sitar Classical','Saxophone Band','Mixed Band'];
 let current='All';
 function render(){grid.innerHTML='';const list=(window.HC_VIDEOS||[]).filter(v=>current==='All'||v.category===current);
 if(!list.length){grid.innerHTML='<div class="empty">Videos for this category will be added soon.</div>';return;}
