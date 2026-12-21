@@ -5,6 +5,11 @@ window.HC_VIDEOS = [
     "youtube": "https://www.youtube-nocookie.com/embed/0DWtrZ0XxRg"
   },
   {
+    "title": "BE THE PERSON WHO NEVER STOPS SHOWING UP!",
+    "category": "Rock Band",
+    "file": "BE THE PERSON WHO NEVER STOPS SHOWING UP!😍 ..VIEDEOGRAPHY CREDITS- @suryanshbairathi 🤩EDIT CREDI.mp4"
+  },
+  {
     "title": "Rock Band | Live Show 03",
     "category": "Rock Band",
     "file": "videos/IMG_0023.MOV"
@@ -13,11 +18,6 @@ window.HC_VIDEOS = [
     "title": "Rock Band | Live Show 04",
     "category": "Rock Band",
     "file": "videos/IMG_0042_1.MOV"
-  },
-  {
-    "title": "BE THE PERSON WHO NEVER STOPS SHOWING UP!",
-    "category": "Rock Band",
-    "file": "BE THE PERSON WHO NEVER STOPS SHOWING UP!😍 ..VIEDEOGRAPHY CREDITS- @suryanshbairathi 🤩EDIT CREDI.mp4"
   },
   {
     "title": "Golden Lamps Choir | Live Performance",
