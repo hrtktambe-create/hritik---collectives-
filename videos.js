@@ -12,7 +12,7 @@ window.HC_VIDEOS = [
   {
     "title": "Rock Band | Live Show 03",
     "category": "Rock Band",
-    "file": "videos/IMG_0023.MOV"
+    "file": "videos/IMG_0023_rockband.mp4"
   },
   {
     "title": "Rock Band | Live Show 04",
