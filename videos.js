@@ -17,7 +17,7 @@ window.HC_VIDEOS = [
   {
     "title": "Rock Band | Live Show 04",
     "category": "Rock Band",
-    "file": "videos/IMG_0042_1.MOV"
+    "file": "videos/IMG_0042_1_compatible.mp4"
   },
   {
     "title": "Golden Lamps Choir | Live Performance",
